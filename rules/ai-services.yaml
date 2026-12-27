@@ -1,0 +1,62 @@
+# AI Services Domain Rule-Set for Mihomo / Clash Verge Rev / FlClash
+# Maintainer: https://github.com/spmiuska/ai-network-guide
+# Usage: Route this RULE-SET to a dedicated US/JP/SG node (DO NOT use HK nodes)
+
+payload:
+  # Anthropic / Claude / Claude Code
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.claude.com'
+  - '+.claudeusercontent.com'
+  - '+.clau.de'
+
+  # OpenAI / ChatGPT / Codex / Sora
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.oaistatic.com'
+  - '+.oaiusercontent.com'
+  - '+.sora.com'
+  - '+.chat.com'
+  - 'openaiapi-site.azureedge.net'
+
+  # Google Gemini / AI Studio / DeepMind / Antigravity
+  - '+.gemini.google.com'
+  - '+.aistudio.google.com'
+  - '+.makersuite.google.com'
+  - '+.deepmind.com'
+  - '+.deepmind.google'
+  - '+.generativeai.google'
+  - '+.generativelanguage.googleapis.com'
+  - '+.alkalimakersuite-pa.clients6.google.com'
+  - '+.proactivebackend-pa.googleapis.com'
+  - '+.geller-pa.googleapis.com'
+  - '+.notebooklm.google.com'
+  - '+.jules.google.com'
+  - '+.antigravity.google'
+
+  # Cursor & AI IDEs
+  - '+.cursor.sh'
+  - '+.cursor.com'
+  - '+.cursor-cdn.com'
+  - '+.codeium.com'
+  - '+.windsurf.com'
+  - '+.cognition.ai'
+
+  # GitHub Copilot
+  - '+.githubcopilot.com'
+  - 'copilot-proxy.githubusercontent.com'
+  - 'api.individual.githubcopilot.com'
+
+  # Perplexity / xAI Grok / Poe / HuggingFace
+  - '+.perplexity.ai'
+  - '+.x.ai'
+  - '+.grok.com'
+  - '+.poe.com'
+  - '+.huggingface.co'
+  - '+.hf.co'
+  - '+.groq.com'
+  - '+.mistral.ai'
+  - '+.cohere.ai'
+  - '+.cohere.com'
+  - '+.replicate.com'
+  - '+.openrouter.ai'
